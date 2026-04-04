@@ -1,0 +1,11 @@
+:host {
+  display: block;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #1a1a2e;
+  border-left: 4px solid #6c63ff;
+  padding-left: 0.75rem;
+}

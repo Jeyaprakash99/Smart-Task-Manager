@@ -1,0 +1,17 @@
+<div class="card p-3 mb-3">
+  <h4>Add Task</h4>
+
+  <input class="form-control mb-2" [(ngModel)]="title" placeholder="Title">
+
+  <textarea class="form-control mb-2" [(ngModel)]="description" placeholder="Description"></textarea>
+
+  <select class="form-control mb-2" [(ngModel)]="priority">
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+
+  <input type="date" class="form-control mb-2" [(ngModel)]="dueDate">
+
+  <button class="btn btn-primary" (click)="addTask()">Add Task</button>
+</div>

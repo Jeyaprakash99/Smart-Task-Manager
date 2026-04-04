@@ -1,0 +1,23 @@
+<div class="card p-3">
+  <h4>Task List</h4>
+
+  <div *ngFor="let task of tasks" class="border p-2 mb-2">
+    <h5 [class.text-decoration-line-through]="task.completed">
+      {{task.title}}
+    </h5>
+
+    <p>{{task.description}}</p>
+
+    <small>Priority: {{task.priority}} | Due: {{task.dueDate | date}}</small>
+
+    <br>
+
+    <button class="btn btn-success btn-sm me-2" (click)="toggle(task.id)">
+      Done
+    </button>
+
+    <button class="btn btn-danger btn-sm" (click)="delete(task.id)">
+      Delete
+    </button>
+  </div>
+</div>
